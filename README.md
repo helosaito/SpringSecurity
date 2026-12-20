@@ -1,6 +1,6 @@
 # Spring Boot e Spring Security
 
-Projeto acadêmico para estudar conceitos de segurança em aplicações back-end usando Java e Spring Boot.
+Projeto acadêmico para estudar conceitos de segurança em aplicações back-end utilizando Java e Spring Boot.
 
 ## Tecnologias
 
@@ -14,9 +14,25 @@ Projeto acadêmico para estudar conceitos de segurança em aplicações back-end
 
 ## Como executar
 
-1. Clone o repositório.
-2. Abra o projeto em uma IDE compatível com Java.
-3. Aguarde o Maven baixar as dependências.
-4. Execute a classe principal da aplicação.
+1. Clone este repositório.
+2. Abra o projeto em uma IDE compatível com Java, como IntelliJ IDEA.
+3. Aguarde o Maven carregar as dependências.
+4. Execute a classe principal da aplicação Spring Boot.
 
-> Projeto de estudos. Consulte o código para conhecer os recursos implementados.
+Pelo terminal:
+
+```bash
+./mvnw spring-boot:run
+```
+
+No Windows:
+
+```powershell
+.mvnw.cmd spring-boot:run
+```
+
+## Objetivo
+
+Praticar a integração do Spring Security em uma aplicação web Java, junto de conceitos de persistência com JPA.
+
+> Projeto acadêmico de estudos. Consulte o código para conhecer os recursos efetivamente implementados.
